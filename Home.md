@@ -9,3 +9,15 @@ After cloning, cd into the B2G directory:
     cd B2G-FlingOne
 
 Configuring for your device:
+
+    ./config.sh rk30sdk
+
+To build B2G, use the build.sh tool:
+
+    ./build.sh
+
+After build completed, simply type:
+
+    ./flash.sh
+
+This command will generate the image files, and give you the instructions on how to flash your device.
