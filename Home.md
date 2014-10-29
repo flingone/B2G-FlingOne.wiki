@@ -23,6 +23,7 @@ After build completed, simply type:
     ./flash.sh
 
 Or you may want to build and flash individual module:
+
     ./build.sh gecko
     ./flash.sh gecko
 
