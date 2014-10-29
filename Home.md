@@ -10,8 +10,8 @@ After cloning, cd into the B2G directory:
 
 Configuring for your device:
 
-    ./config.sh rk30sdk       # based on jb, stable. Or
-    ./config.sh rk30sdk-kk    # based on kk, development on going
+    ./config.sh rk30sdk       # pure B2G based on jb, stable.
+    ./config.sh rk30sdk-kk    # pure B2G based on kk, development on going
     BRANCH='matchstick' ./config.sh -d rk30sdk # matchstick based on jb, development on going
 
 To build B2G, use the build.sh tool:
