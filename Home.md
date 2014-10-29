@@ -12,6 +12,7 @@ Configuring for your device:
 
     ./config.sh rk30sdk       # based on jb, stable. Or
     ./config.sh rk30sdk-kk    # based on kk, development on going
+    BRANCH='matchstick' ./config.sh -d rk30sdk # matchstick based on jb, development on going
 
 To build B2G, use the build.sh tool:
 
