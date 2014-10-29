@@ -22,9 +22,9 @@ After build completed, simply type:
 
     ./flash.sh
 
+This command will generate the image files, and give you the instructions on how to flash your device.
+
 Or you may want to build and flash individual module:
 
     ./build.sh gecko
     ./flash.sh gecko
-
-This command will generate the image files, and give you the instructions on how to flash your device.
