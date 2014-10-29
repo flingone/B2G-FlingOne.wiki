@@ -17,9 +17,13 @@ Configuring for your device:
 To build B2G, use the build.sh tool:
 
     ./build.sh
-
+ 
 After build completed, simply type:
 
     ./flash.sh
+
+Or you may want to build and flash individual module:
+    ./build.sh gecko
+    ./flash.sh gecko
 
 This command will generate the image files, and give you the instructions on how to flash your device.
