@@ -11,5 +11,11 @@ Then use a powered micro-USB OTG cable to connect to the mouse or keyboard, and 
 
 Have fun ......
 
-When you want to switch back to slave mode, e.g.
+When you want to switch back to slave mode, e.g. to flash the dongle, you need to switch back to slave mode
+
+    adb root
+    adb shell 'echo 2 >/data/otg.cfg'
+    adb shell sync
+
+Then pull out the OTG cable, and plug in the micro USB cable. The USB interface will be restored to slav mode. 
     
