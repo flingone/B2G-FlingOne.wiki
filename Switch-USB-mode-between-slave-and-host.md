@@ -17,5 +17,5 @@ When you want to switch back to slave mode, e.g. to flash the dongle, you need t
     adb shell 'echo 2 >/data/otg.cfg'
     adb shell sync
 
-Then pull out the OTG cable, and plug in the micro USB cable. The USB interface will be restored to slav mode. 
+Then pull out the OTG cable, and plug in the micro USB cable. The USB interface will be restored to slave mode. 
     
