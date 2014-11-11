@@ -16,4 +16,4 @@
 4.Confirm AndroidTool status bar shows "Found One LOADER Device", as shown in Figure.  
 5.Press “Run” button, then waiting for the flashing until the list view of right side shows "Download image OK" which means flashing successfully.  
 6.Now you can disconnect MatchStick from PC.  
-![Flash Tool Chart](/Users/yingjian/Documents/01_openflint.org/github/Flashtool.png)
+![Flash Tool Chart](http://openflint.github.io/assets/images/flash-tool.png)
