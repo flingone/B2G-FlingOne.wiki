@@ -1,4 +1,4 @@
-## MatchStick Firmware Flash Instruction 
+## Flashing Instructions
 * Prepare the environment  
     * Unzip Firmware to a folder  
     * You can see Flash Tool in the folder, named "AndroidTool.exe", and MatchStick Flash Driver in the "Driver" folder   
