@@ -1,8 +1,3 @@
-## Firmware Download Location
-| Version | Platform | Download | MD5 Checksum |
-|:-------:|:--------:|:--------:|-------------:|
-| MatchStick.201411110758 | B2G2.0 Gonk4.2 | [Link](http://fling2flint.s3.amazonaws.com/matchstick/firmware/release/matchstick-201411110758.zip) | 25af9c086a6273a94dd8ab5df3228395 |
-
 ## MatchStick Firmware Flash Instruction 
 * Prepare the environment  
     * Unzip Firmware to a folder  
@@ -18,3 +13,8 @@
     * Press “Run” button, then waiting for the flashing until the list view of right side shows "Download image OK" which means flashing successfully.  
     * Now you can disconnect MatchStick from PC.  
 ![Flash Tool Chart](http://openflint.github.io/assets/images/flash-tool.png)
+
+## Firmware Download Location
+| Version | Platform | Download | MD5 Checksum |
+|:-------:|:--------:|:--------:|-------------:|
+| MatchStick.201411110758 | B2G2.0 Gonk4.2 | [Link](http://fling2flint.s3.amazonaws.com/matchstick/firmware/release/matchstick-201411110758.zip) | 25af9c086a6273a94dd8ab5df3228395 |
