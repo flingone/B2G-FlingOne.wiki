@@ -1,4 +1,4 @@
-Welcome to the B2G-FlingOne wiki!
+Welcome to the B2G-FlingOne wiki! Flingone provides the B2G code base of the [Matchstick](/openflint/openflint.github.io/wiki/Matchstick) dongle.
 
 To clone the flingone repository, use git:
 
