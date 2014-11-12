@@ -1,4 +1,4 @@
-The Flingone has a micro USB interface which works in slave mode by default. You can connect it to your PC and use adb to debug on it. When you want to connect a keyboard or mouse on it, please switch the USB mode to host:
+The Matchstick has a micro USB interface which works in slave mode by default. You can connect it to your PC and use adb to debug on it. When you want to connect a keyboard or mouse on it, please switch the USB mode to host:
 
     adb root
     adb shell 'echo 1 >/data/otg.cfg'
