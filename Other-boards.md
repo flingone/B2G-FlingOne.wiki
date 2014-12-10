@@ -6,3 +6,11 @@ cd B2G-FlingOne
 ./build.sh
 ./flash.sh
 ```
+sm3188b
+```
+git clone git://github.com/flingone/B2G-FlingOne.git
+cd B2G-FlingOne
+./config.sh sm3188b
+./build.sh
+./flash.sh
+```
