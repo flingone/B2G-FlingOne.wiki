@@ -10,10 +10,12 @@ git clone git://github.com/flingone/B2G-FlingOne.git
 After cloning, cd into the B2G directory to config for the flingone and fetch source code:
 ```
 cd B2G-FlingOne
-BRANCH='matchstick' ./config.sh -d rk30sdk # matchstick based on Gonk 4.2, development on going
+BRANCH='matchstick' ./config.sh -d rk30sdk    # matchstick based on Gonk 4.2, stable.
+BRANCH='matchstick' ./config.sh -d rk30sdk-kk # matchstick based on Gonk 4.4.2, development on going
 ```
 And if you would like to build up pure Firefox OS without Matchstick's features on the dongle:
 ```
+cd B2G-FlingOne
 ./config.sh rk30sdk       # pure B2G based on Gonk 4.2, stable.
 ./config.sh rk30sdk-kk    # pure B2G based on Gonk 4.4.2, development on going
 ```
