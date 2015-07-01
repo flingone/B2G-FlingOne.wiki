@@ -22,3 +22,10 @@ cd B2G-FlingOne
 ./build.sh
 ./flash.sh
 ```
+swallow
+```
+git clone https://github.com/flingone/B2G-FlingOne
+cd B2G-FlingOne
+git checkout -b swallow origin/swallow
+./config.sh rk30sdk-kk
+```
